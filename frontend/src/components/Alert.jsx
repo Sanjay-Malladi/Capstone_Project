@@ -1,0 +1,1 @@
+import {CheckCircle2,X} from "lucide-react";export default function Alert({type="error",message,onDismiss}){if(!message)return null;return <div className={`alert ${type}`}>{type==="success"?<CheckCircle2 size={17}/>:<X size={17}/>}<span>{message}</span>{onDismiss&&<button onClick={onDismiss}>Dismiss</button>}</div>}
